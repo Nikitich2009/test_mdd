@@ -1,0 +1,546 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Хлеб белый",
+      "price": 45,
+      "category": "food",
+      "image": "/white-bread.png",
+      "description": "Свежий белый хлеб",
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "name": "Молоко 3.2%",
+      "price": 85,
+      "category": "food",
+      "image": "/vintage-milk-bottle.png",
+      "description": "Натуральное коровье молоко",
+      "inStock": true
+    },
+    {
+      "id": 3,
+      "name": "Яблоки красные",
+      "price": 120,
+      "category": "food",
+      "image": "/red-apples.png",
+      "description": "Сочные красные яблоки",
+      "inStock": false
+    },
+    {
+      "id": 4,
+      "name": "Сыр российский",
+      "price": 350,
+      "category": "food",
+      "image": "/russian-cheese.png",
+      "description": "Твердый сыр российский",
+      "inStock": true
+    },
+    {
+      "id": 5,
+      "name": "Макароны",
+      "price": 65,
+      "category": "food",
+      "image": "/colorful-pasta-arrangement.png",
+      "description": "Макароны высшего сорта",
+      "inStock": true
+    },
+    {
+      "id": 6,
+      "name": "Куриное филе",
+      "price": 280,
+      "category": "food",
+      "image": "/grilled-chicken-breast.png",
+      "description": "Свежее куриное филе",
+      "inStock": true
+    },
+    {
+      "id": 19,
+      "name": "Рис длиннозерный",
+      "price": 95,
+      "category": "food",
+      "image": "/white-rice-grains.png",
+      "description": "Качественный рис для гарниров",
+      "inStock": true
+    },
+    {
+      "id": 20,
+      "name": "Гречка ядрица",
+      "price": 110,
+      "category": "food",
+      "image": "/placeholder-e5t07.png",
+      "description": "Гречневая крупа высшего сорта",
+      "inStock": true
+    },
+    {
+      "id": 21,
+      "name": "Масло подсолнечное",
+      "price": 125,
+      "category": "food",
+      "image": "/placeholder-9vdlc.png",
+      "description": "Рафинированное подсолнечное масло",
+      "inStock": true
+    },
+    {
+      "id": 22,
+      "name": "Яйца куриные",
+      "price": 95,
+      "category": "food",
+      "image": "/placeholder-iu5ap.png",
+      "description": "Свежие куриные яйца, 10 шт",
+      "inStock": true
+    },
+    {
+      "id": 23,
+      "name": "Творог 9%",
+      "price": 145,
+      "category": "food",
+      "image": "/cottage-cheese-container.png",
+      "description": "Натуральный творог 9% жирности",
+      "inStock": false
+    },
+    {
+      "id": 24,
+      "name": "Колбаса докторская",
+      "price": 320,
+      "category": "food",
+      "image": "/doctor-sausage-sliced.png",
+      "description": "Вареная колбаса докторская",
+      "inStock": true
+    },
+    {
+      "id": 25,
+      "name": "Картофель",
+      "price": 35,
+      "category": "food",
+      "image": "/fresh-potatoes.png",
+      "description": "Свежий картофель, 1 кг",
+      "inStock": true
+    },
+    {
+      "id": 26,
+      "name": "Морковь",
+      "price": 45,
+      "category": "food",
+      "image": "/fresh-carrots.png",
+      "description": "Свежая морковь, 1 кг",
+      "inStock": true
+    },
+    {
+      "id": 27,
+      "name": "Лук репчатый",
+      "price": 25,
+      "category": "food",
+      "image": "/placeholder-mmxfh.png",
+      "description": "Репчатый лук, 1 кг",
+      "inStock": true
+    },
+    {
+      "id": 28,
+      "name": "Бананы",
+      "price": 85,
+      "category": "food",
+      "image": "/ripe-bananas-bunch.png",
+      "description": "Спелые бананы, 1 кг",
+      "inStock": true
+    },
+    {
+      "id": 29,
+      "name": "Апельсины",
+      "price": 135,
+      "category": "food",
+      "image": "/fresh-oranges.png",
+      "description": "Сочные апельсины, 1 кг",
+      "inStock": false
+    },
+    {
+      "id": 30,
+      "name": "Йогурт натуральный",
+      "price": 75,
+      "category": "food",
+      "image": "/natural-yogurt-cup.png",
+      "description": "Натуральный йогурт без добавок",
+      "inStock": true
+    },
+    {
+      "id": 31,
+      "name": "Хлеб черный",
+      "price": 55,
+      "category": "food",
+      "image": "/dark-rye-bread.png",
+      "description": "Ржаной хлеб с семечками",
+      "inStock": true
+    },
+    {
+      "id": 32,
+      "name": "Рыба семга",
+      "price": 650,
+      "category": "food",
+      "image": "/salmon-fillet.png",
+      "description": "Свежее филе семги",
+      "inStock": true
+    },
+
+    {
+      "id": 7,
+      "name": "Футболка хлопковая",
+      "price": 1200,
+      "category": "clothing",
+      "image": "/plain-cotton-tee.png",
+      "description": "100% хлопок, размеры S-XL",
+      "inStock": true
+    },
+    {
+      "id": 8,
+      "name": "Джинсы классические",
+      "price": 3500,
+      "category": "clothing",
+      "image": "/classic-jeans.png",
+      "description": "Классические джинсы синего цвета",
+      "inStock": true
+    },
+    {
+      "id": 9,
+      "name": "Кроссовки спортивные",
+      "price": 4500,
+      "category": "clothing",
+      "image": "/placeholder-iuats.png",
+      "description": "Удобные спортивные кроссовки",
+      "inStock": false
+    },
+    {
+      "id": 10,
+      "name": "Куртка зимняя",
+      "price": 8900,
+      "category": "clothing",
+      "image": "/winter-jacket.png",
+      "description": "Теплая зимняя куртка",
+      "inStock": true
+    },
+    {
+      "id": 11,
+      "name": "Платье летнее",
+      "price": 2800,
+      "category": "clothing",
+      "image": "/woman-in-floral-summer-dress.png",
+      "description": "Легкое летнее платье",
+      "inStock": true
+    },
+    {
+      "id": 12,
+      "name": "Рубашка деловая",
+      "price": 2200,
+      "category": "clothing",
+      "image": "/business-shirt.png",
+      "description": "Классическая деловая рубашка",
+      "inStock": true
+    },
+    {
+      "id": 33,
+      "name": "Свитер шерстяной",
+      "price": 3200,
+      "category": "clothing",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Теплый шерстяной свитер",
+      "inStock": true
+    },
+    {
+      "id": 34,
+      "name": "Брюки классические",
+      "price": 2800,
+      "category": "clothing",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Классические брюки для офиса",
+      "inStock": true
+    },
+    {
+      "id": 35,
+      "name": "Юбка джинсовая",
+      "price": 1800,
+      "category": "clothing",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Стильная джинсовая юбка",
+      "inStock": false
+    },
+    {
+      "id": 36,
+      "name": "Блузка шелковая",
+      "price": 3500,
+      "category": "clothing",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Элегантная шелковая блузка",
+      "inStock": true
+    },
+    {
+      "id": 37,
+      "name": "Шорты спортивные",
+      "price": 1500,
+      "category": "clothing",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Удобные спортивные шорты",
+      "inStock": true
+    },
+    {
+      "id": 38,
+      "name": "Пальто демисезонное",
+      "price": 7500,
+      "category": "clothing",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Стильное демисезонное пальто",
+      "inStock": true
+    },
+    {
+      "id": 39,
+      "name": "Носки хлопковые",
+      "price": 350,
+      "category": "clothing",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Комплект хлопковых носков, 5 пар",
+      "inStock": true
+    },
+    {
+      "id": 40,
+      "name": "Шапка вязаная",
+      "price": 850,
+      "category": "clothing",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Теплая вязаная шапка",
+      "inStock": false
+    },
+    {
+      "id": 41,
+      "name": "Перчатки кожаные",
+      "price": 1200,
+      "category": "clothing",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Элегантные кожаные перчатки",
+      "inStock": true
+    },
+    {
+      "id": 42,
+      "name": "Ремень кожаный",
+      "price": 1800,
+      "category": "clothing",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Классический кожаный ремень",
+      "inStock": true
+    },
+    {
+      "id": 43,
+      "name": "Кардиган вязаный",
+      "price": 2900,
+      "category": "clothing",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Уютный вязаный кардиган",
+      "inStock": true
+    },
+    {
+      "id": 44,
+      "name": "Сапоги зимние",
+      "price": 5500,
+      "category": "clothing",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Теплые зимние сапоги",
+      "inStock": true
+    },
+    {
+      "id": 45,
+      "name": "Майка базовая",
+      "price": 650,
+      "category": "clothing",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Базовая майка из хлопка",
+      "inStock": true
+    },
+    {
+      "id": 46,
+      "name": "Худи с капюшоном",
+      "price": 2500,
+      "category": "clothing",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Комфортное худи с капюшоном",
+      "inStock": false
+    },
+
+    {
+      "id": 13,
+      "name": "Смартфон iPhone",
+      "price": 89000,
+      "category": "electronics",
+      "image": "/modern-smartphone.png",
+      "description": "Последняя модель iPhone",
+      "inStock": true
+    },
+    {
+      "id": 14,
+      "name": "Ноутбук MacBook",
+      "price": 125000,
+      "category": "electronics",
+      "image": "/macbook-laptop.png",
+      "description": "MacBook Air 13 дюймов",
+      "inStock": false
+    },
+    {
+      "id": 15,
+      "name": "Наушники AirPods",
+      "price": 18000,
+      "category": "electronics",
+      "image": "/generic-wireless-earbuds.png",
+      "description": "Беспроводные наушники AirPods",
+      "inStock": true
+    },
+    {
+      "id": 16,
+      "name": "Планшет iPad",
+      "price": 45000,
+      "category": "electronics",
+      "image": "/ipad-tablet.png",
+      "description": "iPad 10.9 дюймов",
+      "inStock": true
+    },
+    {
+      "id": 17,
+      "name": "Телевизор Samsung",
+      "price": 65000,
+      "category": "electronics",
+      "image": "/samsung-tv.png",
+      "description": "Smart TV 55 дюймов",
+      "inStock": true
+    },
+    {
+      "id": 18,
+      "name": "Клавиатура механическая",
+      "price": 8500,
+      "category": "electronics",
+      "image": "/mechanical-keyboard.png",
+      "description": "Механическая клавиатура с подсветкой",
+      "inStock": false
+    },
+    {
+      "id": 47,
+      "name": "Мышь беспроводная",
+      "price": 2500,
+      "category": "electronics",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Эргономичная беспроводная мышь",
+      "inStock": true
+    },
+    {
+      "id": 48,
+      "name": "Монитор 27 дюймов",
+      "price": 25000,
+      "category": "electronics",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "4K монитор для работы и игр",
+      "inStock": true
+    },
+    {
+      "id": 49,
+      "name": "Веб-камера HD",
+      "price": 4500,
+      "category": "electronics",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "HD веб-камера для видеозвонков",
+      "inStock": true
+    },
+    {
+      "id": 50,
+      "name": "Колонки Bluetooth",
+      "price": 6500,
+      "category": "electronics",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Портативные Bluetooth колонки",
+      "inStock": false
+    },
+    {
+      "id": 51,
+      "name": "Умные часы Apple Watch",
+      "price": 35000,
+      "category": "electronics",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Умные часы с фитнес-трекером",
+      "inStock": true
+    },
+    {
+      "id": 52,
+      "name": "Роутер Wi-Fi 6",
+      "price": 8900,
+      "category": "electronics",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Высокоскоростной Wi-Fi 6 роутер",
+      "inStock": true
+    },
+    {
+      "id": 53,
+      "name": "SSD накопитель 1TB",
+      "price": 12000,
+      "category": "electronics",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Быстрый SSD накопитель 1TB",
+      "inStock": true
+    },
+    {
+      "id": 54,
+      "name": "Микрофон USB",
+      "price": 7500,
+      "category": "electronics",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Профессиональный USB микрофон",
+      "inStock": true
+    },
+    {
+      "id": 55,
+      "name": "Внешний аккумулятор",
+      "price": 3200,
+      "category": "electronics",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Портативный аккумулятор 20000mAh",
+      "inStock": false
+    },
+    {
+      "id": 56,
+      "name": "Игровая консоль PlayStation",
+      "price": 55000,
+      "category": "electronics",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Игровая консоль PlayStation 5",
+      "inStock": true
+    },
+    {
+      "id": 57,
+      "name": "Электронная книга Kindle",
+      "price": 15000,
+      "category": "electronics",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Электронная книга с подсветкой",
+      "inStock": true
+    },
+    {
+      "id": 58,
+      "name": "Фитнес-браслет",
+      "price": 4500,
+      "category": "electronics",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Фитнес-браслет с пульсометром",
+      "inStock": true
+    },
+    {
+      "id": 59,
+      "name": "Умная колонка Яндекс",
+      "price": 8500,
+      "category": "electronics",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Умная колонка с голосовым помощником",
+      "inStock": true
+    },
+    {
+      "id": 60,
+      "name": "Дрон с камерой",
+      "price": 25000,
+      "category": "electronics",
+      "image": "/placeholder.svg?height=200&width=200",
+      "description": "Квадрокоптер с 4K камерой",
+      "inStock": false
+    }
+  ]
+}
