@@ -1,4 +1,4 @@
-import { Select } from "../ui";
+import { Select } from "../select";
 import type { SortKey } from "../../store";
 
 const OPTIONS = [
@@ -11,10 +11,10 @@ const OPTIONS = [
 export function SortSelect({
   value,
   onChange,
-}: Readonly<{
+}: {
   value: SortKey;
   onChange: (v: SortKey) => void;
-}>) {
+}) {
   return (
     <Select
       value={value}

@@ -3,11 +3,10 @@ import { createSlice, type PayloadAction } from "@reduxjs/toolkit";
 export type SortKey = "name_asc" | "name_desc" | "price_asc" | "price_desc";
 
 export type CatalogState = {
-  page: number; // 1-based
+  page: number;
   limit: number;
-  categories: string[]; // ["food","clothes"]
+  categories: string[];
   sort: SortKey;
-  q: string;
 };
 
 const initialState: CatalogState = {
@@ -15,7 +14,6 @@ const initialState: CatalogState = {
   limit: 12,
   categories: [],
   sort: "name_asc",
-  q: "",
 };
 
 const catalogSlice = createSlice({
@@ -43,22 +41,11 @@ const catalogSlice = createSlice({
       s.sort = a.payload;
       s.page = 1;
     },
-    setQuery: (s, a: PayloadAction<string>) => {
-      s.q = a.payload;
-      s.page = 1;
-    },
     resetFilters: () => initialState,
   },
 });
 
-export const {
-  setPage,
-  setLimit,
-  toggleCategory,
-  setCategories,
-  setSort,
-  setQuery,
-  resetFilters,
-} = catalogSlice.actions;
+export const { setPage, setLimit, setCategories, setSort } =
+  catalogSlice.actions;
 
 export default catalogSlice.reducer;

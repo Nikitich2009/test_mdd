@@ -1,41 +1,30 @@
-import { useState, useCallback, memo } from "react";
+import { useState } from "react";
 import { House, ShoppingCart, Menu, X } from "lucide-react";
 import { Container } from "./сontainer";
 import { NavButton } from "./nav-button";
 import { Button } from "./ui";
 import { Link } from "react-router-dom";
 import { useAppDispatch, useAppSelector, toggleCart } from "../store";
+import { NAVIGATION_CATEGORIES } from "../constants/categories";
 
-interface NavigationCategory {
-  readonly label: string;
-  readonly to: string;
-}
-
-const CATEGORIES: readonly NavigationCategory[] = [
-  { label: "Все товары", to: "/products" },
-  { label: "Еда", to: "/products/food" },
-  { label: "Одежда", to: "/products/clothes" },
-  { label: "Электроника", to: "/products/electronics" },
-] as const;
-
-export const Header = memo(() => {
+export const Header = () => {
   const dispatch = useAppDispatch();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const cartItemsCount = useAppSelector((state) =>
     state.cart.items.reduce((sum, item) => sum + item.quantity, 0),
   );
 
-  const handleToggleCart = useCallback(() => {
+  const handleToggleCart = () => {
     dispatch(toggleCart());
-  }, [dispatch]);
+  };
 
-  const handleToggleMobileMenu = useCallback(() => {
+  const handleToggleMobileMenu = () => {
     setIsMobileMenuOpen((prev) => !prev);
-  }, []);
+  };
 
-  const handleCloseMobileMenu = useCallback(() => {
+  const handleCloseMobileMenu = () => {
     setIsMobileMenuOpen(false);
-  }, []);
+  };
 
   return (
     <header className="border-b border-gray-300 bg-white/80 backdrop-blur-md sticky top-0 z-30">
@@ -52,7 +41,7 @@ export const Header = memo(() => {
               Главная
             </NavButton>
 
-            {CATEGORIES.map((category) => (
+            {NAVIGATION_CATEGORIES.map((category) => (
               <NavButton key={category.to} to={category.to}>
                 {category.label}
               </NavButton>
@@ -115,7 +104,7 @@ export const Header = memo(() => {
                 Главная
               </Link>
 
-              {CATEGORIES.map((category) => (
+              {NAVIGATION_CATEGORIES.map((category) => (
                 <Link
                   key={category.to}
                   to={category.to}
@@ -131,4 +120,4 @@ export const Header = memo(() => {
       </Container>
     </header>
   );
-});
+};

@@ -1,4 +1,4 @@
-import { Select } from "../ui";
+import { Select } from "../select";
 import { PAGINATION_LIMITS } from "../../constants";
 
 const OPTIONS = PAGINATION_LIMITS.map((limit) => ({

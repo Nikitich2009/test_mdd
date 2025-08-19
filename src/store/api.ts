@@ -7,7 +7,6 @@ export interface ProductsQuery {
   limit: number;
   categories: string[];
   sort: SortKey;
-  q?: string;
 }
 
 export interface ProductsResponse {
@@ -20,50 +19,41 @@ export const api = createApi({
   baseQuery: fetchBaseQuery({
     baseUrl: "http://localhost:3000",
   }),
+  tagTypes: ["Products"],
   endpoints: (build) => ({
     getProducts: build.query<ProductsResponse, ProductsQuery>({
-      query: () => {
-        return { url: `/products` };
-      },
-      transformResponse: (resp: Product[], _meta, arg) => {
-        let allItems = [...resp];
-        
-        if (arg.categories.length > 0) {
-          allItems = allItems.filter(item => arg.categories.includes(item.category));
+      // Отключаем кеширование для отладки пагинации
+      keepUnusedDataFor: 0,
+      providesTags: (_result, _error, arg) => [
+        { type: "Products", id: JSON.stringify(arg) },
+      ],
+      query: (params) => {
+        // Формируем query параметры для бэкенда
+        const queryParams: Record<string, string> = {
+          page: params.page.toString(),
+          limit: params.limit.toString(),
+          sort: params.sort,
+        };
+
+        // Добавляем категории если они есть
+        if (params.categories.length > 0) {
+          queryParams.categories = params.categories.join(',');
         }
-        
-        if (arg.q?.trim()) {
-          const query = arg.q.trim().toLowerCase();
-          allItems = allItems.filter(item => 
-            item.name.toLowerCase().includes(query) ||
-            item.description.toLowerCase().includes(query)
-          );
-        }
-        
-        const totalCount = allItems.length;
-        
-        switch (arg.sort) {
-          case "name_asc":
-            allItems.sort((a, b) => a.name.localeCompare(b.name, 'ru'));
-            break;
-          case "name_desc":
-            allItems.sort((a, b) => b.name.localeCompare(a.name, 'ru'));
-            break;
-          case "price_asc":
-            allItems.sort((a, b) => a.price - b.price);
-            break;
-          case "price_desc":
-            allItems.sort((a, b) => b.price - a.price);
-            break;
-        }
-        
-        const startIndex = (arg.page - 1) * arg.limit;
-        const endIndex = startIndex + arg.limit;
-        const items = allItems.slice(startIndex, endIndex);
-        
+
+
         return {
-          items,
-          total: totalCount,
+          url: '/products',
+          params: queryParams,
+        };
+      },
+      transformResponse: (response: Product[], meta) => {
+        // Получаем общее количество из заголовка X-Total-Count
+        const totalCount = meta?.response?.headers.get('x-total-count');
+        const total = totalCount ? parseInt(totalCount, 10) : response.length;
+
+        return {
+          items: response,
+          total,
         };
       },
     }),

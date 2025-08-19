@@ -6,7 +6,7 @@ interface CategoryOption {
 }
 
 interface CategoryFiltersProps {
-  options: readonly CategoryOption[];
+  options: CategoryOption[];
   value: string[];
   onChange: (next: string[]) => void;
 }
@@ -15,7 +15,7 @@ export function CategoryFilters({
   options,
   value,
   onChange,
-}: Readonly<CategoryFiltersProps>) {
+}: CategoryFiltersProps) {
   const toggle = (v: string) => {
     const has = value.includes(v);
     onChange(has ? value.filter((x) => x !== v) : [...value, v]);

@@ -1,8 +1,9 @@
 import React from "react";
 import { Package, Shirt, Smartphone } from "lucide-react";
 import { CategoryCard, Container } from "../components";
+import { CATEGORY_ROUTES, CATEGORY_NAMES } from "../constants/categories";
 
-export const CategoryPage: React.FC = () => {
+export const HomePage: React.FC = () => {
   return (
     <Container>
       <section className="flex flex-col items-center gap-4">
@@ -14,21 +15,21 @@ export const CategoryPage: React.FC = () => {
         </p>
         <div className="flex flex-wrap justify-center gap-4">
           <CategoryCard
-            to="/products/food"
+            to={CATEGORY_ROUTES.FOOD}
             desc="еда"
-            name="Еда"
+            name={CATEGORY_NAMES.FOOD}
             icon={<Package className="size-9" />}
           />
           <CategoryCard
-            to="/products/clothes"
+            to={CATEGORY_ROUTES.CLOTHES}
             desc="одежда"
-            name="Одежда"
+            name={CATEGORY_NAMES.CLOTHES}
             icon={<Shirt className="size-9" />}
           />
           <CategoryCard
-            to="/products/electronics"
+            to={CATEGORY_ROUTES.ELECTRONICS}
             desc="электроника"
-            name="Электроника"
+            name={CATEGORY_NAMES.ELECTRONICS}
             icon={<Smartphone className="size-9" />}
           />
         </div>
