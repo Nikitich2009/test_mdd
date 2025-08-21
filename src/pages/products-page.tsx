@@ -1,4 +1,5 @@
 import { useParams } from "react-router-dom";
+import { useCallback } from "react";
 import {
   useAppDispatch,
   useAppSelector,
@@ -39,6 +40,10 @@ export function ProductsPage() {
     route.category,
   );
   const categoryTitle = useCategoryTitle(categories, route.category);
+
+  const handlePageChange = useCallback((p: number) => {
+    dispatch(setPage(p));
+  }, [dispatch]);
 
   if (error) {
     return (
@@ -121,7 +126,7 @@ export function ProductsPage() {
             limit={limit}
             total={total}
             itemsCount={items.length}
-            onPageChange={(p) => dispatch(setPage(p))}
+            onPageChange={handlePageChange}
           />
         )}
       </section>

@@ -1,4 +1,5 @@
 import { X, ShoppingCart } from "lucide-react";
+import { useCallback } from "react";
 import {
   useAppDispatch,
   useAppSelector,
@@ -20,13 +21,19 @@ export const CartSidebar = () => {
 
   const totalItemsCount = items.reduce((sum, item) => sum + item.quantity, 0);
 
-  const handleUpdateQuantity = (id: number, quantity: number) => {
-    dispatch(updateQuantity({ id, quantity }));
-  };
+  const handleUpdateQuantity = useCallback(
+    (id: number, quantity: number) => {
+      dispatch(updateQuantity({ id, quantity }));
+    },
+    [dispatch],
+  );
 
-  const handleRemove = (id: number) => {
-    dispatch(removeFromCart(id));
-  };
+  const handleRemove = useCallback(
+    (id: number) => {
+      dispatch(removeFromCart(id));
+    },
+    [dispatch],
+  );
 
   const handleClearCart = () => {
     dispatch(clearCart());
